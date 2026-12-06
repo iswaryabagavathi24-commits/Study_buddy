@@ -18,3 +18,4 @@ unstructured[pdf]
 
 gradio
 python-dotenv
+opencv-python-headless
